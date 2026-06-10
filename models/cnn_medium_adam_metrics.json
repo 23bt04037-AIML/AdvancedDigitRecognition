@@ -1,0 +1,7 @@
+{
+  "model": "cnn_medium_adam",
+  "accuracy": 0.9934,
+  "macro_f1": 0.9934,
+  "auc_roc": 1.0,
+  "parameters": 102474
+}

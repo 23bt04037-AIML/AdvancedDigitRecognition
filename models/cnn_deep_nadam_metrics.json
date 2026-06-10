@@ -1,0 +1,7 @@
+{
+  "model": "cnn_deep_nadam",
+  "accuracy": 0.9955,
+  "macro_f1": 0.9955,
+  "auc_roc": 1.0,
+  "parameters": 872426
+}

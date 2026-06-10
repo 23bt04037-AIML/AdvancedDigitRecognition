@@ -1,0 +1,7 @@
+{
+  "model": "cnn_deep_rmsprop",
+  "accuracy": 0.9953,
+  "macro_f1": 0.9953,
+  "auc_roc": 1.0,
+  "parameters": 872426
+}

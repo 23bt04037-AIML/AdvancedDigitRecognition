@@ -1,0 +1,40 @@
+{
+  "model": "cnn_medium",
+  "folds": 5,
+  "mean_accuracy": 0.1168,
+  "std_accuracy": 0.0099,
+  "mean_f1": 0.024,
+  "std_f1": 0.0085,
+  "per_fold": [
+    {
+      "fold": 1,
+      "accuracy": 0.1345,
+      "macro_f1": 0.039255552452886734,
+      "time_s": 108.3
+    },
+    {
+      "fold": 2,
+      "accuracy": 0.1125,
+      "macro_f1": 0.020224719101123594,
+      "time_s": 123.4
+    },
+    {
+      "fold": 3,
+      "accuracy": 0.1125,
+      "macro_f1": 0.020224719101123594,
+      "time_s": 107.9
+    },
+    {
+      "fold": 4,
+      "accuracy": 0.112,
+      "macro_f1": 0.02014388489208633,
+      "time_s": 106.1
+    },
+    {
+      "fold": 5,
+      "accuracy": 0.1125,
+      "macro_f1": 0.020224719101123594,
+      "time_s": 120.9
+    }
+  ]
+}

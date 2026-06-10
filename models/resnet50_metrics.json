@@ -1,0 +1,7 @@
+{
+  "model": "resnet50",
+  "test_accuracy": 0.8778,
+  "macro_f1": 0.8761118567344767,
+  "auc_roc": 0.9890411416463589,
+  "training_time_s": 3223.3
+}

@@ -1,0 +1,7 @@
+{
+  "model": "mobilenetv2",
+  "test_accuracy": 0.8669,
+  "macro_f1": 0.8638348945126253,
+  "auc_roc": 0.9879462312503129,
+  "training_time_s": 5456.6
+}
